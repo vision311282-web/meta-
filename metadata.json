@@ -1,0 +1,5 @@
+{
+  "name": "Agency Ad Report V3",
+  "description": "A professional advertising performance reporting tool. Upload CSV data from FB/Google/TikTok to generate instant, print-ready PDF reports with visualizations.",
+  "requestFramePermissions": []
+}
